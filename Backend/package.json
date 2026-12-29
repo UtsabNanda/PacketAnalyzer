@@ -1,0 +1,14 @@
+{
+  "name": "netpulse-backend",
+  "version": "1.0.0",
+  "description": "Real-time backend for NetPulse network security monitor",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "pg": "^8.23.0",
+    "ws": "^8.18.3"
+  }
+}
